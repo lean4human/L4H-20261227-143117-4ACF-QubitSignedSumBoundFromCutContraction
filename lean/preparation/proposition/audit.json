@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero x both inequalities read zero<=zero and the weighted frame is zero. At g=2 the rank parameter is two, and at g>=3 it is three. Both denominators are positive. Rho endpoints zero and one remain conditional on their stated contraction premise.",
+      "clause": "claim-1",
+      "conclusion": "The complete two-bound conclusion is asserted for every such x and u; no existential choice restricts the tested vector family.",
+      "definitions": "vdot is the Euclidean inner product, vlen its nonnegative square root, and biggest the maximum of all 2^g signed-sum lengths. quadSum is the squared-length sum. frame u ell is the weighted sum of outer products.",
+      "dependencies": "All configurations and admissible contractions: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The proof uses Gram duality, weighted outer-product traces, length Cauchy-Schwarz and the PSD rank trace estimate.",
+      "hypotheses": "The contraction premise is for Gram matrices of unit directions in R3, exactly the rank-at-most-three elliptope. Each x_i is its own nonnegative length times u_i; zero x_i permits any unit direction.",
+      "nonvacuity": "Rho=0 is admissible because the identity is the uniform average of all sign outer products. Nonzero configurations and the rho=2/3 six-setting certificate in Lemma5.2 show the weighted claim is substantive.",
+      "quantifiers": "The source universal configuration statement is represented after the same arbitrary g, rho and rank-three contraction premise; consistent unit choices cover zero vectors as well.",
+      "scope_and_credit": "Nechita and Laurent, Theorem5.1, PDF page16, prove these two inequalities. The target preserves their three-dimensional domain and the weaker rank-three contraction assumption; no full-rank contraction premise is substituted.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero x both inequalities read zero<=zero and the weighted frame is zero. At g=2 the rank parameter is two, and at g>=3 it is three. Both denominators are positive. Rho endpoints zero and one remain conditional on their stated contraction premise.",
+      "clause": "claim-2",
+      "conclusion": "The exact source weights are one minus rho on Q and rho on trace(B*B); the largest signed norm is squared after taking the full finite maximum.",
+      "definitions": "vdot is the Euclidean inner product, vlen its nonnegative square root, and biggest the maximum of all 2^g signed-sum lengths. quadSum is the squared-length sum. frame u ell is the weighted sum of outer products.",
+      "dependencies": "Weighted frame trace inequality: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The proof uses Gram duality, weighted outer-product traces, length Cauchy-Schwarz and the PSD rank trace estimate.",
+      "hypotheses": "The contraction premise is for Gram matrices of unit directions in R3, exactly the rank-at-most-three elliptope. Each x_i is its own nonnegative length times u_i; zero x_i permits any unit direction.",
+      "nonvacuity": "Rho=0 is admissible because the identity is the uniform average of all sign outer products. Nonzero configurations and the rho=2/3 six-setting certificate in Lemma5.2 show the weighted claim is substantive.",
+      "quantifiers": "For each common admissible contraction and every length-weighted unit decomposition, the first conjunct compares the full squared signed-sum maximum with Q and the squared-frame trace.",
+      "scope_and_credit": "Nechita and Laurent, Theorem5.1, PDF page16, prove these two inequalities. The target preserves their three-dimensional domain and the weaker rank-three contraction assumption; no full-rank contraction premise is substituted.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero x both inequalities read zero<=zero and the weighted frame is zero. At g=2 the rank parameter is two, and at g>=3 it is three. Both denominators are positive. Rho endpoints zero and one remain conditional on their stated contraction premise.",
+      "clause": "claim-3",
+      "conclusion": "The coefficient is (1-rho)/g+rho/r multiplying L squared. Length Cauchy-Schwarz and the PSD rank-trace bound give precisely this expression.",
+      "definitions": "vdot is the Euclidean inner product, vlen its nonnegative square root, and biggest the maximum of all 2^g signed-sum lengths. quadSum is the squared-length sum. frame u ell is the weighted sum of outer products.",
+      "dependencies": "Dimension-sensitive length inequality: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The proof uses Gram duality, weighted outer-product traces, length Cauchy-Schwarz and the PSD rank trace estimate.",
+      "hypotheses": "The contraction premise is for Gram matrices of unit directions in R3, exactly the rank-at-most-three elliptope. Each x_i is its own nonnegative length times u_i; zero x_i permits any unit direction.",
+      "nonvacuity": "Rho=0 is admissible because the identity is the uniform average of all sign outer products. Nonzero configurations and the rho=2/3 six-setting certificate in Lemma5.2 show the weighted claim is substantive.",
+      "quantifiers": "The second conjunct remains universal over the same g,rho,x,u and uses the source r=min(3,g), which is positive because g>=2.",
+      "scope_and_credit": "Nechita and Laurent, Theorem5.1, PDF page16, prove these two inequalities. The target preserves their three-dimensional domain and the weaker rank-three contraction assumption; no full-rank contraction premise is substituted.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7ea3c6fc934e8bc7b1137ecb30c0431ecae57927f47bf2aeadee0e5e60b94602",
+  "repository": "lean4human/L4H-20261227-143117-4ACF-QubitSignedSumBoundFromCutContraction",
+  "reviewer_operation": "site-review-fGuZWGt46S-9a3LRryCFpS0DVc-efczV4GXjEEAyIcA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Both displayed bounds of Theorem5.1 are retained together: the first records the weighted frame trace and the second the dimension-sensitive length coefficient. The universal contraction, the chosen unit decomposition, zero vectors and the min(3,g) rank are all represented explicitly. The separate derived point records equation5.4 rather than silently omitting it.",
+  "source_digest": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
+  "target_id": "proposition"
+}
