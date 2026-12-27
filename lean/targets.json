@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff",
-      "source": {
-        "revision": "9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
-        "path": "README.md",
-        "sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
-        "authors": [
-          "Ion Nechita",
-          "Monique Laurent"
-        ],
-        "locator": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
-        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
-      },
       "reading": {
         "en": {
           "statement": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold.",
@@ -36,7 +23,44 @@
           "title": "由割多面体收缩得到的带符号和下界",
           "value": "给出适用于任意长度权重的收缩界，并明确三维秩约束带来的改进。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The family may contain zero vectors. An arbitrary unit direction is allowed for each zero vector and has zero contribution. The index range includes two, and a contraction factor of zero is allowed.",
+        "correspondence": {
+          "conclusion": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold.",
+          "correspondence": "Proves the weighted bound for arbitrary lengths and its dimension-dependent strengthening for each admissible contraction.",
+          "definitions": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+          "hypotheses": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+          "reviewer": "site-review-fGuZWGt46S-9a3LRryCFpS0DVc-efczV4GXjEEAyIcA",
+          "scope": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
+          "source_statement": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold."
+        },
+        "dependencies": "The cut polytope is represented by nonnegative normalized weights on sign matrices; the dimension estimate uses the rank of a weighted sum of rank-one matrices.",
+        "domains": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+        "evidence": {
+          "audit_sha256": "19f079d6ea13e9fad05529c2196276b82a227735f474404ea251f3ca5d70976c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7ea3c6fc934e8bc7b1137ecb30c0431ecae57927f47bf2aeadee0e5e60b94602"
+        },
+        "nonvacuity": "The family may contain zero vectors. An arbitrary unit direction is allowed for each zero vector and has zero contribution. The index range includes two, and a contraction factor of zero is allowed.",
+        "preparer": "site-publication-9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+        "reviewer": "site-review-fGuZWGt46S-9a3LRryCFpS0DVc-efczV4GXjEEAyIcA",
+        "source_sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
+        "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff"
+      },
+      "source": {
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
+        "path": "README.md",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+        "revision": "9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+        "sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb"
+      },
+      "state": "ready",
+      "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff"
     }
   }
 }
