@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4ACF-QubitSignedSumBoundFromCutContraction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff",
+      "source": {
+        "revision": "9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+        "path": "README.md",
+        "sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold.",
+          "title": "Signed-sum bounds from an admissible cut contraction",
+          "value": "Proves the weighted bound for arbitrary lengths and its dimension-dependent strengthening for each admissible contraction."
+        },
+        "zh": {
+          "statement": "成立 $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ 和 $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$。",
+          "title": "由割多面体收缩得到的带符号和下界",
+          "value": "给出适用于任意长度权重的收缩界，并明确三维秩约束带来的改进。"
+        }
+      }
+    }
+  }
 }
