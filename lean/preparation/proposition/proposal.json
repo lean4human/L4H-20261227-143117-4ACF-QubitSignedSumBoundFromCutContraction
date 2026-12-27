@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Then, every",
+      "id": "claim-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (g : ℕ) (ρ : ℝ), 2 ≤ g → 0 ≤ ρ → ρ ≤ 1 →\n    (∀ u : Fin g → Fin 3 → ℝ, (∀ i, vdot (u i) (u i) = 1) →\n      cut ((1 - ρ) • 1 + ρ • corr u)) →\n    ∀ (x u : Fin g → Fin 3 → ℝ), (∀ i, vdot (u i) (u i) = 1 ∧\n      x i = vlen (x i) • u i) →\n    let B := frame u (fun i => vlen (x i))\n    (1 - ρ) * quadSum x + ρ * (B * B).trace ≤ biggest x ^ 2 ∧\n    ((1 - ρ) / (g : ℝ) + ρ / ((min 3 g : ℕ) : ℝ)) * lengthSum x ^ 2 ≤ biggest x ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$M(x)^2\\ge(1-\\rho)Q(x)+\\rho\\operatorname{tr}(B^2)$",
+      "id": "claim-2",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (g : ℕ) (ρ : ℝ), 2 ≤ g → 0 ≤ ρ → ρ ≤ 1 →\n    (∀ u : Fin g → Fin 3 → ℝ, (∀ i, vdot (u i) (u i) = 1) →\n      cut ((1 - ρ) • 1 + ρ • corr u)) →\n    ∀ (x u : Fin g → Fin 3 → ℝ), (∀ i, vdot (u i) (u i) = 1 ∧\n      x i = vlen (x i) • u i) →\n    let B := frame u (fun i => vlen (x i))\n    (1 - ρ) * quadSum x + ρ * (B * B).trace ≤ biggest x ^ 2 ∧\n    ((1 - ρ) / (g : ℝ) + ρ / ((min 3 g : ℕ) : ℝ)) * lengthSum x ^ 2 ≤ biggest x ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$M(x)^2\\ge\\left(\\frac{1-\\rho}{g}+\\frac{\\rho}{r}\\right)L(x)^2$",
+      "id": "claim-3",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (g : ℕ) (ρ : ℝ), 2 ≤ g → 0 ≤ ρ → ρ ≤ 1 →\n    (∀ u : Fin g → Fin 3 → ℝ, (∀ i, vdot (u i) (u i) = 1) →\n      cut ((1 - ρ) • 1 + ρ • corr u)) →\n    ∀ (x u : Fin g → Fin 3 → ℝ), (∀ i, vdot (u i) (u i) = 1 ∧\n      x i = vlen (x i) • u i) →\n    let B := frame u (fun i => vlen (x i))\n    (1 - ρ) * quadSum x + ρ * (B * B).trace ≤ biggest x ^ 2 ∧\n    ((1 - ρ) / (g : ℝ) + ρ / ((min 3 g : ℕ) : ℝ)) * lengthSum x ^ 2 ≤ biggest x ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+  "reading": {
+    "en": {
+      "contribution": "Proves the weighted bound for arbitrary lengths and its dimension-dependent strengthening for each admissible contraction.",
+      "credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+      "motivation": "Signed-sum bounds from an admissible cut contraction",
+      "statement": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold.",
+      "title": "Signed-sum bounds from an admissible cut contraction"
+    },
+    "zh": {
+      "contribution": "给出适用于任意长度权重的收缩界，并明确三维秩约束带来的改进。",
+      "credit": "Ion Nechita 与 Monique Laurent，2026 年 12 月关于最不相容二元量子比特测量的预印本，arXiv 第一版。",
+      "motivation": "由割多面体收缩得到的带符号和下界",
+      "statement": "成立 $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ 和 $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$。",
+      "title": "由割多面体收缩得到的带符号和下界"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-143117-4ACF-QubitSignedSumBoundFromCutContraction",
+  "review_scope": {
+    "boundary_cases": "The family may contain zero vectors. An arbitrary unit direction is allowed for each zero vector and has zero contribution. The index range includes two, and a contraction factor of zero is allowed.",
+    "correspondence": {
+      "conclusion": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold.",
+      "correspondence": "Proves the weighted bound for arbitrary lengths and its dimension-dependent strengthening for each admissible contraction.",
+      "definitions": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+      "hypotheses": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+      "reviewer": "site-review-fGuZWGt46S-9a3LRryCFpS0DVc-efczV4GXjEEAyIcA",
+      "scope": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
+      "source_statement": "The inequalities $M^2\\ge(1-\\rho)Q+\\rho\\operatorname{tr}(B^2)$ and $M^2\\ge((1-\\rho)/g+\\rho/r)L^2$ hold."
+    },
+    "dependencies": "The cut polytope is represented by nonnegative normalized weights on sign matrices; the dimension estimate uses the rank of a weighted sum of rank-one matrices.",
+    "domains": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. Let $g\\ge 2$, $r=\\min(3,g)$ and $0\\le\\rho\\le 1$. For every tuple of $g$ unit directions with Gram matrix $U$, assume that $(1-\\rho)I+\\rho U$ belongs to the cut polytope. For each $x_i$ write $x_i=\\ell_i u_i$ with $\\ell_i=\\|x_i\\|$ and $u_i$ a unit vector, and set $B=\\sum_i\\ell_i u_i u_i^{\\mathsf T}$.",
+    "nonvacuity": "The family may contain zero vectors. An arbitrary unit direction is allowed for each zero vector and has zero contribution. The index range includes two, and a contraction factor of zero is allowed.",
+    "preparer": "site-publication-9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+    "reviewer": "site-review-fGuZWGt46S-9a3LRryCFpS0DVc-efczV4GXjEEAyIcA",
+    "source_sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
+    "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ion Nechita",
+      "Monique Laurent"
+    ],
+    "locator": "Section 5, Theorem 5.1, equations 5.2–5.3, page 16",
+    "path": "README.md",
+    "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+    "revision": "9cfe5ca6618b45204ea07c43d5b3824e8d83a123",
+    "sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb"
+  },
+  "source_digest": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb",
+  "sources": {
+    "README.md": {
+      "sha256": "6d88b42abea82d4b3647b2c4c85cb8c9292a90c8c46da0a06bd61dd616739afb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef vdot (u v : Fin 3 → ℝ) : ℝ := ∑ k, u k * v k\nnoncomputable def vlen (u : Fin 3 → ℝ) : ℝ := Real.sqrt (vdot u u)\ndef sgn (b : Bool) : ℝ := if b then 1 else -1\ndef vsum {g : ℕ} (x : Fin g → Fin 3 → ℝ) (e : Fin g → Bool) : Fin 3 → ℝ :=\n  fun k => ∑ i, sgn (e i) * x i k\nnoncomputable def biggest {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  Finset.univ.sup' ⟨fun _ => false, Finset.mem_univ _⟩ (fun e => vlen (vsum x e))\nnoncomputable def lengthSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vlen (x i)\ndef quadSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vdot (x i) (x i)\ndef frame {g : ℕ} (v : Fin g → Fin 3 → ℝ) (ell : Fin g → ℝ) :\n    Matrix (Fin 3) (Fin 3) ℝ :=\n  fun k l => ∑ i, ell i * v i k * v i l\ndef cut {g : ℕ} (C : Matrix (Fin g) (Fin g) ℝ) : Prop :=\n  ∃ w : (Fin g → Bool) → ℝ, (∀ s, 0 ≤ w s) ∧ (∑ s, w s) = 1 ∧\n    ∀ i j, C i j = ∑ s, w s * sgn (s i) * sgn (s j)\ndef corr {g r : ℕ} (v : Fin g → Fin r → ℝ) : Matrix (Fin g) (Fin g) ℝ :=\n  fun i j => ∑ k, v i k * v j k\ndef wishpool_target_prop : Prop :=\n  ∀ (g : ℕ) (ρ : ℝ), 2 ≤ g → 0 ≤ ρ → ρ ≤ 1 →\n    (∀ u : Fin g → Fin 3 → ℝ, (∀ i, vdot (u i) (u i) = 1) →\n      cut ((1 - ρ) • 1 + ρ • corr u)) →\n    ∀ (x u : Fin g → Fin 3 → ℝ), (∀ i, vdot (u i) (u i) = 1 ∧\n      x i = vlen (x i) • u i) →\n    let B := frame u (fun i => vlen (x i))\n    (1 - ρ) * quadSum x + ρ * (B * B).trace ≤ biggest x ^ 2 ∧\n    ((1 - ρ) / (g : ℝ) + ρ / ((min 3 g : ℕ) : ℝ)) * lengthSum x ^ 2 ≤ biggest x ^ 2\n",
+    "state": "preparing",
+    "target_digest": "839f198dbe1353ca17ec03a8c228567398c9f2aa8be9f8a41fe6b1172ba4fdff"
+  },
+  "target_id": "proposition"
+}
